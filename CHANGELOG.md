@@ -1,3 +1,7 @@
+## [0.1.3] - 2026-12-24
+
+- Remove Ruby 4.1 upper-bound
+
 ## [0.1.2] - 2026-10-22
 
 - Fix bug caused by older versions of gems not having a ruby_version attribute

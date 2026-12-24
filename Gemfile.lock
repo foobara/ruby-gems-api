@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    foobara-ruby-gems-api (0.1.2)
+    foobara-ruby-gems-api (0.1.3)
       foobara (>= 0.7.5, < 2.0.0)
       foobara-http-api-command (< 2.0.0)
 
@@ -289,6 +289,7 @@ CHECKSUMS
   ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
   base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
   bigdecimal (4.1.4) sha256=786b23cdc1f7d300c68400d618781cf8c812a5eceb657e7792774569a8cae593
+  bundler (4.0.24) sha256=16ca64e20816a0cf151a948fb141d788602996d2b4d73577b74388fe84fa98bc
   byebug (13.0.0) sha256=d2263efe751941ca520fa29744b71972d39cbc41839496706f5d9b22e92ae05d
   coderay (1.1.3) sha256=dc530018a4684512f8f38143cd2a096c9f02a1fc2459edcfe534787a7fc77d4b
   crack (1.0.1) sha256=ff4a10390cd31d66440b7524eb1841874db86201d5b70032028553130b6d4c7e
@@ -326,7 +327,7 @@ CHECKSUMS
   foobara-resque-connector-generator (0.0.2) sha256=bfd4666569ff3250a04da6a619fc1f158f8d3b73fd1587affbaf0df925fee7be
   foobara-resque-scheduler-connector-generator (0.0.2) sha256=a7c6251f3c5d618374d296a8ef499dec4a4485cc43337c52c08a515a56d8925c
   foobara-rubocop-rules (1.1.1) sha256=af7000f0c1dbf9a97dde78207c04a2a2b1b11726e616fe88ad223302e47b7b8f
-  foobara-ruby-gems-api (0.1.2)
+  foobara-ruby-gems-api (0.1.3)
   foobara-sh-cli-connector (1.1.5) sha256=7166763a5ccb9e6b3bacb7bbf4bcb7b17eb2176d91067e64655af8e49a239ca5
   foobara-sh-cli-connector-generator (0.2.0) sha256=2fce97c0a7bf72d9b9ec8d5226ace7b6f253e3492cc22e5c12517fdcf1c8ceb7
   foobara-spec-helpers (0.1.3) sha256=39455c6c2c77493e7e5fc670f2d38ed83b602e0611a320fd16e0522896c9fff6
@@ -395,7 +396,7 @@ CHECKSUMS
   webmock (6.0.0) sha256=ddf2efcd5d643d3a99917a1ba22f808a49eb9fdf82599ddaedd5ad4940607e72
 
 RUBY VERSION
-  ruby 4.0.7
+  ruby 4.0.10
 
 BUNDLED WITH
-  4.0.20
+  4.0.24
